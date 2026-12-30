@@ -1,0 +1,23 @@
+DAY 1 – DIAGNOSTIC INDEX
+
+Folder: mehta_rao_diag
+
+FILES AND TOOLS:
+
+1. baseline_systeminfo.txt – Created using systeminfo.
+2. baseline_dxdiag.txt – Created using dxdiag.
+3. baseline_msinfo.txt – Created using System Information.
+4. storage_health.txt – Created using PowerShell Get-PhysicalDisk.
+5. battery_report.html – Created using powercfg.
+6. recent_errors.txt – Created using PowerShell Get-WinEvent.
+7. reliability_monitor.png – Screenshot from Reliability Monitor.
+
+HARDWARE STATUS:
+
+CPU: OK – Evidence: Processor information in baseline_systeminfo.txt.
+RAM: OK – Evidence: Installed Physical Memory in baseline_systeminfo.txt.
+Storage: OK – Evidence: HealthStatus in storage_health.txt.
+Display: OK – Evidence: Display Devices in baseline_dxdiag.txt.
+Events: CHECK – Evidence: Recent events in recent_errors.txt.
+
+PSU voltage: LAB ONLY - multimeter, not tested at home
